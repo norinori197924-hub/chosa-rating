@@ -996,6 +996,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/accd144e5a71.html</loc>
+    <lastmod>2026-12-04T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/acfd3536dfd0.html</loc>
     <lastmod>2026-09-19T00:00:00</lastmod>
     <priority>0.5</priority>
@@ -2546,8 +2551,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/accd144e5a71.html</loc>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/d8c8fefb6f24.html</loc>
     <lastmod>2026-12-04T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/375ae28a6dd9.html</loc>
+    <lastmod>2026-12-04T16:00:00+09:00</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
