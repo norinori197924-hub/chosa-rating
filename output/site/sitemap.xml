@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/about.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/privacy-policy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -1066,6 +1066,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/a38ae3e42fbc.html</loc>
+    <lastmod>2026-12-25T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/a47dd6975896.html</loc>
     <lastmod>2026-11-25T10:40:00+09:00</lastmod>
     <priority>0.5</priority>
@@ -2096,6 +2101,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/30ce2d29e682.html</loc>
+    <lastmod>2026-12-24T17:15:00+09:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/31f735641ee4.html</loc>
     <lastmod>2026-11-26T10:00:00+09:00</lastmod>
     <priority>0.5</priority>
@@ -2566,6 +2576,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/b4a72d7f8de8.html</loc>
+    <lastmod>2026-12-23T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/b78772053e88.html</loc>
     <lastmod>2026-11-14T00:00:00</lastmod>
     <priority>0.5</priority>
@@ -2856,18 +2871,48 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/b4a72d7f8de8.html</loc>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/038982df58a3.html</loc>
+    <lastmod>2026-12-26T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/985f27e207a6.html</loc>
+    <lastmod>2026-12-21T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/3166b370a654.html</loc>
+    <lastmod>2026-12-22T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/c85794c37d9b.html</loc>
+    <lastmod>2026-12-26T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/e4120f60651c.html</loc>
     <lastmod>2026-12-23T00:00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/a38ae3e42fbc.html</loc>
-    <lastmod>2026-12-25T00:00:00</lastmod>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/5bc64a9a8788.html</loc>
+    <lastmod>2026-12-23T00:00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/30ce2d29e682.html</loc>
-    <lastmod>2026-12-24T17:15:00+09:00</lastmod>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/091fa1073ec6.html</loc>
+    <lastmod>2026-12-24T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/a5bb95a7db49.html</loc>
+    <lastmod>2026-12-25T15:36:00+09:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/f41dfb94a0e5.html</loc>
+    <lastmod>2026-12-25T10:00:00+09:00</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
