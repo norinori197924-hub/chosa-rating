@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/about.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/privacy-policy.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -431,6 +431,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/03ddd588a255.html</loc>
+    <lastmod>2026-12-28T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/04de830bb5ed.html</loc>
     <lastmod>2026-12-02T00:00:00</lastmod>
     <priority>0.5</priority>
@@ -628,6 +633,11 @@
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/34d854323a72.html</loc>
     <lastmod>2026-07-21T17:00:00+09:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/364c22c43b08.html</loc>
+    <lastmod>2026-12-28T00:00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1471,6 +1481,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/f841b77af19d.html</loc>
+    <lastmod>2026-12-30T00:00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/f88e4d3bd1e2.html</loc>
     <lastmod>2026-12-19T00:00:00</lastmod>
     <priority>0.5</priority>
@@ -2183,6 +2198,11 @@
   <url>
     <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/36cd0415f9e4.html</loc>
     <lastmod>2026-08-25T13:30:00+09:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/3710841aea86.html</loc>
+    <lastmod>2026-12-31T07:19:00+09:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -2936,23 +2956,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/364c22c43b08.html</loc>
-    <lastmod>2026-12-28T00:00:00</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/03ddd588a255.html</loc>
-    <lastmod>2026-12-28T00:00:00</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/f841b77af19d.html</loc>
-    <lastmod>2026-12-30T00:00:00</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://norinori197924-hub.github.io/chosa-rating/C/consumer/3710841aea86.html</loc>
-    <lastmod>2026-12-31T07:19:00+09:00</lastmod>
+    <loc>https://norinori197924-hub.github.io/chosa-rating/B/consumer/fa2a44ea110f.html</loc>
+    <lastmod>2027-01-01T10:00:00+09:00</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
